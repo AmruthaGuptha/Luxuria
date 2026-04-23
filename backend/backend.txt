@@ -1,0 +1,15 @@
+backend/
+│
+├── app.py
+├── db.py
+├── init_db.py
+├── product_routes.py
+├── product_service.py
+├── auth_routes.py
+├── auth_service.pyfrontend/
+│frontend/
+├── index.html
+├── auth.html
+├── cart.html
+├── style.css
+├── script.js

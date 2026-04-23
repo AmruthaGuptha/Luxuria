@@ -1,0 +1,12 @@
+frontend/
+│── auth.html        (login + signup in ONE page)
+│── index.html       (products page)
+│── cart.html        (cart page)
+│── style.css        (luxury UI)
+│── script.js        (all logic)
+│── images/
+│     ├── watch.jpg
+│     ├── stilletos.jpg
+│     ├── dress.jpg
+│     ├── dress2.jpg
+│     ├── sunglass.jpg

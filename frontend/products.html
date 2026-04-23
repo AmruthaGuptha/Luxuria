@@ -1,0 +1,24 @@
+<h2>Products</h2>
+<div id="products"></div>
+
+<script>
+fetch("http://127.0.0.1:5000/api/products/")
+.then(r => r.json())
+.then(data => {
+  let div = document.getElementById("products");
+
+  data.forEach(p => {
+    div.innerHTML += `
+      <div style="border:1px solid black; padding:10px; margin:10px;">
+        <h3>${p.name}</h3>
+        <p>₹${p.price}</p>
+        <button onclick="buy('${p.name}')">Buy</button>
+      </div>
+    `;
+  });
+});
+
+function buy(name) {
+  alert(name + " purchased successfully 🎉");
+}
+</script>
